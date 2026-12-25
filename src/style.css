@@ -100,3 +100,86 @@ h3 {
     }
 }
 
+
+/* Read Aloud Controls */
+
+.speech-panel {
+    padding: 22px;
+    margin-bottom: 22px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--surface);
+}
+
+.speech-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.speech-symbol {
+    background: var(--accent-soft);
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 24px;
+}
+
+.speech-heading h3 {
+    color: var(--accent);
+    font-size: 23px;
+}
+
+.speech-heading p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.speech-label {
+    display: block;
+    font-weight: 600;
+    margin: 12px 0 5px;
+}
+
+.speech-panel select {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--text);
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.speech-speed {
+    margin-top: 12px;
+}
+
+.speech-speed select {
+    margin-top: 6px;
+}
+
+.speech-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.speech-status {
+    color: var(--accent);
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+    .speech-panel {
+        padding: 16px;
+    }
+
+    .speech-buttons button {
+        flex: 1 1 auto;
+    }
+}
+
